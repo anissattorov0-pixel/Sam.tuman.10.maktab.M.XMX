@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samarqand — 2750 yillik tarix</title>
+
+<style>
+ .in{
+      background: #0fff57;
+      color: white;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: bold;
+      padding: 10px 20px;
+      border-radius: 16px;
+      white-space: nowrap;
+ }
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#0f172a;color:white;overflow-x:hidden}
+
+nav{position:fixed;width:100%;display:flex;justify-content:center;gap:40px;padding:20px;background:rgba(0,0,0,0.7);backdrop-filter:blur(10px);z-index:1000}
+nav a{text-decoration:none;color:#38bdf8;font-weight:bold;transition:.3s}
+nav a:hover{color:#facc15}
+
+.hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://upload.wikimedia.org/wikipedia/commons/1/1e/Registan_Square_Samarkand.jpg') center/cover}
+.hero h1{font-size:4rem;color:#facc15;text-shadow:0 0 20px #facc15;animation:glow 2s infinite alternate}
+.hero p{margin-top:20px;font-size:1.3rem;color:#38bdf8}
+
+@keyframes glow{from{text-shadow:0 0 10px #facc15}to{text-shadow:0 0 40px #facc15}}
+
+section{padding:100px 20px;max-width:1100px;margin:auto;opacity:0;transform:translateY(60px);transition:1s}
+section.active{opacity:1;transform:translateY(0)}
+
+h2{text-align:center;margin-bottom:40px;color:#facc15}
+
+.card{background:#1e293b;padding:25px;border-radius:20px;margin:20px 0;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:.4s}
+.card:hover{transform:translateY(-10px) scale(1.03);box-shadow:0 0 30px #38bdf8}
+
+.timeline{border-left:3px solid #38bdf8;padding-left:20px}
+.timeline div{margin:20px 0}
+
+.quiz-box{background:#111827;padding:30px;border-radius:20px;margin:20px 0;box-shadow:0 0 25px #38bdf8}
+.quiz-box h3{margin-bottom:15px}
+.quiz-box button{display:block;margin:10px 0;padding:10px;border:none;border-radius:10px;cursor:pointer;background:#38bdf8;color:black;transition:.3s}
+.quiz-box button:hover{background:#facc15}
+.result{margin-top:10px;font-weight:bold}
+
+footer{text-align:center;padding:40px;background:#020617;color:#38bdf8}
+
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="O'zbek.html" class="in" style="text-align: center;">Qaytish</a>
+<a href="#about">Tarix</a>
+<a href="#places">Obidalar</a>
+<a href="#quiz">Mega Quiz</a>
+</nav>
+
+<div class="hero">
+<h1>SAMARQAND</h1>
+<p>2750 yillik buyuk tarixga ega shahar</p>
+</div>
+
+<section id="about">
+<h2>📜 Tarixi</h2>
+<div class="card">Samarqand miloddan avvalgi VIII asrda tashkil topgan. U qadimda Sug'd davlati markazi bo‘lgan.</div>
+<div class="card">329-yilda Aleksandr Makedonskiy tomonidan bosib olingan.</div>
+<div class="card">XIV asrda Amir Temur tomonidan poytaxtga aylantirilgan.</div>
+<div class="card">2001-yilda UNESCO Butunjahon merosi ro‘yxatiga kiritilgan.</div>
+
+<div class="timeline">
+<div><b>Mil.avv. VIII asr</b> – Shahar tashkil topdi</div>
+<div><b>329-yil</b> – Aleksandr kelishi</div>
+<div><b>XIV asr</b> – Temuriylar davri gullashi</div>
+<div><b>2001-yil</b> – UNESCO ro‘yxati</div>
+</div>
+</section>
+
+<section id="places">
+<h2>🏛 Mashhur Obidalar</h2>
+<div class="card">Registon maydoni</div>
+<div class="card">Shohi Zinda majmuasi</div>
+<div class="card">Gur Amir maqbarasi</div>
+<div class="card">Bibi Xonim masjidi</div>
+<div class="card">Ulug‘bek rasadxonasi</div>
+</section>
+
+<section id="quiz">
+<h2>🧠 MEGA QUIZ (10 ta savol)</h2>
+
+<div class="quiz-box">
+<h3>1. Samarqand necha yillik tarixga ega?</h3>
+<button onclick="check(this,true)">2750 yil</button>
+<button onclick="check(this,false)">1500 yil</button>
+<div class="result"></div>
+</div>
+
+<div class="quiz-box">
+<h3>2. Samarqand qaysi asrda tashkil topgan?</h3>
+<button onclick="check(this,true)">Mil.avv VIII asr</button>
+<button onclick="check(this,false)">X asr</button>
+<div class="result"></div>
+</div>
+
+<div class="quiz-box">
+<h3>3. Qaysi sarkarda Samarqandni poytaxt qilgan?</h3>
+<button onclick="check(this,true)">Amir Temur</button>
+<button onclick="check(this,false)">Chingizxon</button>
+<div class="result"></div>
+</div>
+
+<div class="quiz-box">
+<h3>4. Registon qayerda joylashgan?</h3>
+<button onclick="check(this,true)">Samarqand</button>
+<button onclick="check(this,false)">Buxoro</button>
+<div class="result"></div>
+</div>
+
+<div class="quiz-box">
+<h3>5. UNESCO ro‘yxatiga qachon kiritilgan?</h3>
+<button onclick="check(this,true)">2001</button>
+<button onclick="check(this,false)">1991</button>
+<div class="result"></div>
+</div>
+
+<div class="quiz-box">
+<h3>6. Ulug‘bek kim bo‘lgan?</h3>
+<button onclick="check(this,true)">Astronom</button>
+<button onclick="check(this,false)">Shoir</button>
+<div class="result"></div>
+</div>
+
+<div class="quiz-box">
+<h3>7. Gur Amir maqbarasi kimga tegishli?</h3>
+<button onclick="check(this,true)">Amir Temur</button>
+<button onclick="check(this,false)">Bobur</button>
+<div class="result"></div>
+</div>
+
+<div class="quiz-box">
+<h3>8. Samarqand qadimda qanday nomlangan?</h3>
+<button onclick="check(this,true)">Marokanda</button>
+<button onclick="check(this,false)">Afrosiyob</button>
+<div class="result"></div>
+</div>
+
+<div class="quiz-box">
+<h3>9. Shohi Zinda nima?</h3>
+<button onclick="check(this,true)">Maqbaralar majmuasi</button>
+<button onclick="check(this,false)">Bozor</button>
+<div class="result"></div>
+</div>
+
+<div class="quiz-box">
+<h3>10. Samarqand qaysi viloyat markazi?</h3>
+<button onclick="check(this,true)">Samarqand viloyati</button>
+<button onclick="check(this,false)">Toshkent viloyati</button>
+<div class="result"></div>
+</div>
+
+</section>
+
+<footer>
+© 2026 Samarqand 2750 | Ikkinchi Web Loyiham 🚀
+</footer>
+
+<script>
+const sections=document.querySelectorAll('section');
+window.addEventListener('scroll',()=>{
+sections.forEach(sec=>{
+if(sec.getBoundingClientRect().top<window.innerHeight-100){sec.classList.add('active');}
+});
+});
+
+function check(btn,correct){
+let result=btn.parentElement.querySelector('.result');
+if(correct){result.innerHTML="✅ To‘g‘ri!";result.style.color="#22c55e"}
+else{result.innerHTML="❌ Noto‘g‘ri";result.style.color="#ef4444"}
+}
+</script>
+
+</body>
+</html>

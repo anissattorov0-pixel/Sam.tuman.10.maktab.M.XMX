@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<head>
+    <head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Oʻzbekiston Tarixi</title>
+
+
+<style>
+    .inf {
+         background: #656d83;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 20px 30px;
+    border-radius: 16px;
+    white-space: nowrap;
+    }
+    .in{
+          background: #70cd06;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 20px 30px;
+    border-radius: 16px;
+    white-space: nowrap;
+    }
+    .davlat {
+          background: #ff4b84;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 20px 30px;
+    border-radius: 16px;
+    white-space: nowrap;
+    }
+    .anis {
+          background: #0d0008;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 20px 30px;
+    border-radius: 16px;
+    white-space: nowrap;
+    }
+    .i {
+         background: #d60606;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 20px 30px;
+    border-radius: 16px;
+    white-space: nowrap;
+    }
+    .card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.card-text{
+    max-width: 70%;
+}
+
+.info-btn{
+    background: #1e40af;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 20px 30px;
+    border-radius: 16px;
+    white-space: nowrap;
+}
+
+.info-btn:hover{
+    background: #1e40af;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+body {
+background: linear-gradient(120deg, #020617, #0f172a);
+color: #fff;
+overflow-x: hidden;
+}
+header {
+padding: 40px 30px;
+text-align: center;
+animation: fadeDown 1s ease;
+}
+header h1 { font-size: 4rem; }
+header p { color: #cbd5f5; margin-top: 10px; }
+
+
+nav {
+display: flex;
+justify-content: center;
+gap: 200px;
+margin: 20px 0;
+}
+nav button {
+background: #1e293b;
+border: none;
+color: white;
+padding: 12px 20px;
+border-radius: 12px;
+cursor: pointer;
+transition: 0.3s;
+}
+nav button:hover { background: #38bdf8; color: #020617; }
+
+
+section {
+max-width: 1000px;
+margin: auto;
+padding: 30px;
+display: none;
+animation: fadeUp 0.7s ease;
+}
+section.active { display: block; }
+
+
+.card {
+background: rgba(30,41,59,0.8);
+padding: 20px;
+margin-bottom: 20px;
+border-radius: 20px;
+box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+transition: transform 0.3s;
+}
+.card:hover { transform: scale(1.03); }
+
+
+.year { color: #38bdf8; font-weight: bold; }
+
+
+footer {
+text-align: center;
+padding: 20px;
+color: #94a3b8;
+}
+
+
+@keyframes fadeUp {
+from { opacity: 0; transform: translateY(30px); }
+to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeDown {
+from { opacity: 0; transform: translateY(-30px); }
+to { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>🇺🇿 Oʻzbekiston Tarixi</h1>
+<p>Qadimgi davrdan mustaqillikkacha — interaktiv tarix</p>
+</header>
+
+
+<nav>
+<button onclick="showSection('timeline')">Timeline</button>
+<button onclick="showSection('people')">Shaxslar</button>
+<button onclick="showSection('facts')">Faktlar</button>
+</nav>
+
+
+<section id="timeline" class="active">
+    <div class="card">
+<p class="year">Mil.avv. IV asr</p>
+<h2>Soʻgʻdiyona va Baqtriya</h2>
+<p>Markaziy Osiyodagi eng qadimgi sivilizatsiyalar.</p>
+<a href="example.html" class="info-btn">Malumot</a>
+</div>
+<div class="card">
+<p class="year">IX–XII asr</p>
+<h2>Islomiy Uygʻonish</h2>
+<p>Imom Buxoriy, Al-Xorazmiy, Ibn Sino yashagan davr.</p>
+<a href="example2.html" class="inf">Malumot</a>
+</div>
+<div class="card">
+<p class="year">XIV asr</p>
+<h2>Amir Temur</h2>
+<p>Kuchli imperiya va buyuk meʼmoriy yodgorliklar.</p>
+<a href="example3.html" class="in">Malumot</a>
+</div>
+<div class="card">
+<p class="year">1991</p>
+<h2>Mustaqillik</h2>
+<p>Oʻzbekiston mustaqil davlat bo‘ldi.</p>
+    <a href="example4.html" class="i">Malumot</a>
+</div>
+</section>
+
+
+<section id="people">
+<div class="card"><h2>Amir Temur</h2><p>Buyuk sarkarda va davlat arbobi.</p>  <a href="amirtemur.html" class="anis">Malumot</a></div>
+<div class="card"><h2>Al-Xorazmiy</h2><p>Algebra asoschisi.</p>  <a href="al-xorazmiz.html" class="davlat">Malumot</a></div>
+<div class="card"><h2>Imom Buxoriy</h2><p>Islom olamining buyuk muhaddisi.</p>  <a href="amirtemur/imom buxory.html" class="i">Malumot</a></div>
+</section>
+
+
+<section id="facts">
+<div class="card">📌 Samarqand — 2750 yillik tarixga ega. <a href="samrqand.html" class="davlat">Malumot</a></div>
+<div class="card">📌 Buyuk Ipak yoʻli shu hududdan oʻtgan.<a href="ipak yuli.html" class="davlat">Malumot</a></div>
+<div class="card">📌 Oʻzbekiston BMT aʼzosi (1992).A<a href="bmt.html" class="davlat"> Malumot</a></div>
+</section>
+
+
+<footer>
+© 2026 | Oʻzbekiston Tarixi | HTML + CSS + JavaScript
+</footer>
+
+
+<script>
+function showSection(id) {
+document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+}
+</script>
+
+
+</body>
+</html>

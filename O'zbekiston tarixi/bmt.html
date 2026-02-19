@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O'zbekiston va BMT (1992)</title>
+<style>
+    .in{
+      background: #0fff57;
+      color: white;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: bold;
+      padding: 10px 20px;
+      border-radius: 16px;
+      white-space: nowrap;
+ }
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',sans-serif;background:linear-gradient(120deg,#0f2027,#203a43,#2c5364);color:white;overflow-x:hidden}
+nav{position:fixed;width:100%;display:flex;justify-content:center;gap:40px;padding:18px;background:rgba(0,0,0,0.7);backdrop-filter:blur(8px);z-index:1000}
+nav a{color:#00f5ff;text-decoration:none;font-weight:bold;transition:.3s}
+nav a:hover{color:#ffd700}
+header{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://upload.wikimedia.org/wikipedia/commons/5/5c/United_Nations_Headquarters.jpg') center/cover}
+header h1{font-size:3.5rem;color:#ffd700;animation:glow 2s infinite alternate}
+header p{margin-top:20px;font-size:1.2rem;color:#00f5ff}
+@keyframes glow{from{text-shadow:0 0 10px #ffd700}to{text-shadow:0 0 40px #ffd700}}
+section{padding:100px 20px;max-width:1200px;margin:auto;opacity:0;transform:translateY(50px);transition:1s}
+section.active{opacity:1;transform:translateY(0)}
+h2{text-align:center;margin-bottom:40px;color:#ffd700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px}
+.card{background:#111827;padding:25px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:.4s}
+.card:hover{transform:scale(1.05);box-shadow:0 0 25px #00f5ff}
+.timeline{border-left:4px solid #00f5ff;padding-left:20px}
+.timeline div{margin:20px 0}
+.quiz-box{background:#0b1120;padding:25px;border-radius:20px;margin:20px 0;box-shadow:0 0 20px #ffd700}
+.quiz-box button{display:block;width:100%;margin:8px 0;padding:10px;border:none;border-radius:10px;background:#00f5ff;color:black;font-weight:bold;cursor:pointer;transition:.3s}
+.quiz-box button:hover{background:#ffd700}
+.result{margin-top:10px;font-weight:bold}
+footer{text-align:center;padding:40px;background:#020617;color:#ffd700}
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="O'zbek.html" class="in" style="text-align: center;">Qaytish</a>
+<a href="#history">Tarix</a>
+<a href="#activities">Faoliyat</a>
+<a href="#timeline">Timeline</a>
+<a href="#quiz">Mega Quiz</a>
+</nav>
+
+<header>
+<h1>O'zbekiston va BMT</h1>
+<p>O'zbekiston 1992-yil 2-martda BMT a'zosi bo'lgan</p>
+</header>
+
+<section id="history">
+<h2>📜 A'zolik Tarixi</h2>
+<div class="grid">
+<div class="card">O'zbekiston mustaqillikka 1991-yil 31-avgustda erishdi.</div>
+<div class="card">1992-yil 2-mart kuni O'zbekiston BMTga rasmiy a'zo bo'ldi.</div>
+<div class="card">BMTga a'zolik O'zbekistonning xalqaro maydondagi mustaqil subyekt sifatida tan olinishini mustahkamladi.</div>
+<div class="card">O'zbekiston tinchlik, xavfsizlik va barqaror rivojlanish tashabbuslarini ilgari suradi.</div>
+<div class="card">BMT Bosh Assambleyasida O'zbekiston bir necha muhim rezolyutsiyalar tashabbuskori bo'lgan.</div>
+<div class="card">Orol dengizi muammosi bo'yicha xalqaro hamkorlikni rivojlantirish tashabbusi ilgari surilgan.</div>
+</div>
+</section>
+
+<section id="activities">
+<h2>🌍 BMT doirasidagi faoliyat</h2>
+<div class="grid">
+<div class="card">Barqaror rivojlanish maqsadlarini qo'llab-quvvatlash.</div>
+<div class="card">Markaziy Osiyoda yadrosiz hudud tashabbusi.</div>
+<div class="card">Inson huquqlarini himoya qilish sohasidagi hamkorlik.</div>
+<div class="card">Terrorizmga qarshi kurash tashabbuslari.</div>
+<div class="card">Iqlim o'zgarishiga qarshi global harakatlar.</div>
+<div class="card">Yoshlar va ta'lim sohasidagi xalqaro dasturlar.</div>
+</div>
+</section>
+
+<section id="timeline">
+<h2>📅 Muhim sanalar (ustiga bosing)</h2>
+
+<div class="timeline-item" onclick="toggleYear(this)">
+<h3>1991 – Mustaqillik e'lon qilindi</h3>
+<div class="timeline-content">
+<p>1991-yil 31-avgust kuni Oʻzbekiston Respublikasi davlat mustaqilligini e'lon qildi. 1-sentabr Mustaqillik kuni deb belgilandi. Yangi davlat boshqaruv tizimi shakllandi va xalqaro maydonga chiqish boshlandi.</p>
+</div>
+</div>
+
+<div class="timeline-item" onclick="toggleYear(this)">
+<h3>1992 – BMTga a'zo bo'ldi</h3>
+<div class="timeline-content">
+<p>1992-yil 2-mart kuni Oʻzbekiston Birlashgan Millatlar Tashkilotiga qabul qilindi. Nyu-Yorkdagi BMT qarorgohida O‘zbekiston bayrog‘i ko‘tarildi va doimiy vakolatxona ochildi.</p>
+</div>
+</div>
+
+<div class="timeline-item" onclick="toggleYear(this)">
+<h3>1993 – BMT minbarida ilk nutq</h3>
+<div class="timeline-content">
+<p>1993-yilda BMT Bosh Assambleyasida Oʻzbekiston tomonidan ilk nutq so‘zlandi. Unda mintaqaviy xavfsizlik va yadrosiz hudud tashabbusi ilgari surildi.</p>
+</div>
+</div>
+
+<div class="timeline-item" onclick="toggleYear(this)">
+<h3>2017 – Markaziy Osiyo tinchlik tashabbusi</h3>
+<div class="timeline-content">
+<p>2017-yilda Markaziy Osiyoda yaxshi qo‘shnichilik va barqaror rivojlanish tashabbuslari BMT minbarida ilgari surildi.</p>
+</div>
+</div>
+
+<div class="timeline-item" onclick="toggleYear(this)">
+<h3>2020 – Orol dengizi bo'yicha global tashabbus</h3>
+<div class="timeline-content">
+<p>2020-yilda Orolbo‘yi hududini ekologik innovatsiyalar zonasi deb e'lon qilish tashabbusi ilgari surildi va BMT doirasida maxsus trast fondi faoliyati davom etdi.</p>
+</div>
+</div>
+
+</section>
+
+<style>
+.timeline-item{background:#0b1120;margin:15px 0;padding:20px;border-radius:15px;cursor:pointer;transition:.3s;box-shadow:0 0 15px rgba(0,245,255,0.2)}
+.timeline-item:hover{transform:scale(1.02);box-shadow:0 0 25px #00f5ff}
+.timeline-content{max-height:0;overflow:hidden;transition:0.5s ease}
+.timeline-item.active .timeline-content{max-height:500px;margin-top:15px}
+.timeline-item h3{color:#ffd700}
+</style>
+
+<section id="quiz">
+<h2>🧠 10 TA MEGA QUIZ</h2>
+
+<script>
+const questions=[
+"O'zbekiston qachon BMTga a'zo bo'lgan?",
+"Mustaqillik qachon e'lon qilingan?",
+"BMTning asosiy maqsadi nima?",
+"Orol muammosi qayerda joylashgan?",
+"Markaziy Osiyo yadrosiz hudud qachon e'lon qilingan?",
+"BMT Bosh Assambleyasi nima?",
+"Barqaror rivojlanish maqsadlari nechta?",
+"O'zbekiston qaysi mintaqada joylashgan?",
+"BMT shtab-kvartirasi qayerda?",
+"BMT qisqartmasi nimani anglatadi?"
+];
+
+const answers=[
+"1992-yil 2-mart",
+"1991-yil 31-avgust",
+"Tinchlik va xavfsizlikni saqlash",
+"Qoraqalpog'iston hududida",
+"2006",
+"BMTning asosiy organi",
+"17",
+"Markaziy Osiyo",
+"Nyu-York",
+"Birlashgan Millatlar Tashkiloti"
+];
+
+const quizSection=document.getElementById('quiz');
+questions.forEach((q,i)=>{
+let box=document.createElement('div');
+box.className='quiz-box';
+box.innerHTML=`<h3>${i+1}. ${q}</h3>
+<button onclick="check(this,true)">${answers[i]}</button>
+<button onclick="check(this,false)">Noto'g'ri javob</button>
+<div class='result'></div>`;
+quizSection.appendChild(box);
+});
+
+function check(btn,correct){
+let result=btn.parentElement.querySelector('.result');
+if(correct){result.innerHTML="✅ To'g'ri!";result.style.color="#22c55e"}
+else{result.innerHTML="❌ Noto'g'ri";result.style.color="#ef4444"}
+}
+
+function toggleYear(element){element.classList.toggle('active');}
+
+const sections=document.querySelectorAll('section');
+window.addEventListener('scroll',()=>{
+sections.forEach(sec=>{
+if(sec.getBoundingClientRect().top<window.innerHeight-100){sec.classList.add('active');}
+});
+});
+</script>
+
+</section>
+
+<footer>
+© 2026 O'zbekiston va BMT | Professional Interaktiv Site 🚀
+</footer>
+
+</body>
+</html>
